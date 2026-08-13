@@ -30,7 +30,7 @@
 E-commerce headless completo para uma confeitaria artesanal fictícia — **Medusa 2 + Next.js 15** em monorepo Turborepo, com design system próprio, price lists "de/por" em BRL, cache incremental em KV (OpenNext/Cloudflare) e ambiente local que sobe com dois comandos.
 `TypeScript` `Medusa` `Next.js` `Turborepo` `Cloudflare Workers`
 
-### [cvlr-module-featured-product](https://github.com/crevellarivinicius/cvlr-module-featured-product)
+### [magento2-module-featured-product](https://github.com/crevellarivinicius/magento2-module-featured-product)
 
 Módulo Magento 2.4.6 com produto em destaque na homepage e **estoque em tempo real** (MSI salable quantity): service contracts servindo controller, REST e GraphQL; polling condicional com ETag/304; template Hyvä; testes unitários e de integração; CI com o coding standard do Magento.
 `PHP` `Magento 2` `Knockout` `GraphQL` `Hyvä`
