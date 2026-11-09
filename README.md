@@ -27,8 +27,10 @@
 
 ### [saboria-commerce](https://github.com/crevellarivinicius/saboria-commerce)
 
-E-commerce headless completo para uma confeitaria artesanal fictícia — **Medusa 2 + Next.js 15** em monorepo Turborepo, com design system próprio, price lists "de/por" em BRL, cache incremental em KV (OpenNext/Cloudflare) e ambiente local que sobe com dois comandos.
-`TypeScript` `Medusa` `Next.js` `Turborepo` `Cloudflare Workers`
+E-commerce headless completo para uma confeitaria artesanal fictícia — **Medusa 2 + Next.js 16** em monorepo Turborepo, com design system próprio, price lists "de/por" em BRL, cache incremental em KV (OpenNext/Cloudflare) e checkout funcionando de ponta a ponta. Lighthouse **100** de performance no desktop e **91** no mobile, CLS 0.
+
+**▶ [Ver demo ao vivo](https://saboria-commerce-storefront.viniciuscrevellari-portfolio.workers.dev)** — storefront no Cloudflare Workers, backend no Fly.io, Postgres no Supabase e Redis no Upstash.
+`TypeScript` `Medusa` `Next.js` `Turborepo` `Cloudflare Workers` `Fly.io`
 
 ### [magento2-module-featured-product](https://github.com/crevellarivinicius/magento2-module-featured-product)
 
